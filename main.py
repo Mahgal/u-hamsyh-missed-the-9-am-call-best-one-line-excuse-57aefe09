@@ -20,7 +20,8 @@ How the excuse is built:
 * Revised once before this rewrite: "chosen violence"
   replaced "decided to restart", because the excuse
   needs one phrase the reader repeats to someone else.
-* Gate is 120 characters. The line fits, untrimmed.
+* Gate is 120 characters; exactly 100 reads like a
+  message typed fast, not an excuse composed slowly.
 """
 import hashlib
 import json
